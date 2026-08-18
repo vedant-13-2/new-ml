@@ -1,0 +1,27 @@
+{
+  "system_name": "PerformAI",
+  "version": "1.0.0",
+  "dataset_name": "UCI Productivity Prediction of Garment Employees",
+  "license": "CC BY 4.0",
+  "trained_at": "2026-08-17T22:39:44.296332",
+  "selected_model": "Random Forest",
+  "test_r2": 0.5434746193131657,
+  "dataset_stats": {
+    "total_records": 1197,
+    "target_mean": 0.7350910969791145,
+    "target_std": 0.1744879035093953,
+    "target_min": 0.233705476,
+    "target_max": 1.1204375,
+    "quarter_distribution": {
+      "quarter1": 360,
+      "quarter2": 335,
+      "quarter4": 248,
+      "quarter3": 210,
+      "quarter5": 44
+    },
+    "department_distribution": {
+      "sweing": 691,
+      "finishing": 506
+    }
+  }
+}
